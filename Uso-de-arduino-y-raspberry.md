@@ -1,4 +1,4 @@
- # Bievenido a la wiki de Arduino y Raspberry. Espacio de un aficiono de la robótica.
+#Bievenido a la wiki de Arduino y Raspberry. Espacio de un aficiono de la robótica.
 
 El objetivo de este wiki es de mostrar mi experiencia en el uso de la robótica en la educación en todos sus niveles, para ello es necesario expresar un conjunto de definiciones que  nos permita desarrollar paso a paso la propuesta. Qué no es mas de elaborar propuesta por un colectivo con material ya adquirido y otros  que se encuentran en deshuso.
 
