@@ -1,1 +1,1 @@
-Welcome to the arduino wiki!
+Uso de las tablets en la educación.
